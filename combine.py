@@ -49,7 +49,7 @@ for counter in range(num_cycles):
 
     array_containing_queue_sizes = [len(queue) for queue in queues]
     print(array_containing_queue_sizes)
-    container = ax.bar(queue_labels, array_containing_queue_sizes, color=["tab:green"])
+    container = ax.barh(queue_labels, array_containing_queue_sizes, color=["tab:green"])
     artists.append(container)
 
 
